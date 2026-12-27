@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+__pycache__/
+**/__pycache__/
+*.py[cod]
+venv/
+.venv/
+backend/venv/
+node_modules/
+frontend/node_modules/
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Evaluation outputs (keep sample reports if deliberately committed)

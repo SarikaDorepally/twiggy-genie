@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pymongo
+python-dotenv
+pydantic
+pydantic-settings
+PyJWT
+bcrypt
+mcp[cli]
+google-genai
+pytest
+httpx

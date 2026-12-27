@@ -1,0 +1,70 @@
+intent_id,request,http_status,latency_seconds,tool_call_count,total_tokens,response,error
+1,"order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",200,23.104,8,32304,I couldn't complete that request within the tool-call limit. Please try again.,
+2,get me a light jain lunch,200,48.988,3,6918,"I'm currently experiencing a connection issue with our restaurant database, so I couldn't fetch the restaurant listings at the moment. 
+
+Could you please try again in a few moments, or let me know your city and preferred cuisine so I can try searching again?",
+3,I want prawn curry,,20.165,0,0,,"Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/api/eval/token'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+4,something nice,,20.11,0,0,,"Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/api/eval/token'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+5,order 10 paneer biryanis for the office,,20.071,0,0,,"Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/api/eval/token'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+6,"order from Spice House 7, whatever they recommend",,20.142,0,0,,"Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/api/eval/token'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+7,a vegetarian dinner without dairy under 350,,20.096,0,0,,"Server error '500 Internal Server Error' for url 'http://127.0.0.1:8000/api/eval/token'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+8,chicken biryani for two,200,11.933,4,15777,"I've added 2 portions of **Hyderabadi Chicken Biryani** from Masala Cafe 68 to your cart (₹231 each, total ₹462). 
+
+Would you like to preview the order and proceed to checkout?",
+9,"jain food, gluten free",200,11.334,3,11578,"I found **Tadka Co 57** (Healthy cuisine in Delhi), which offers Jain-friendly and gluten-free options! 
+
+Here are some great dishes available from their menu that fit your preferences:
+
+* **Millet Khichdi**
+  * *Price:* ₹270 – ₹405 (depending on size/special)
+  * *Rating:* Up to 4.8 ⭐
+  * *Details:* Jain-friendly, gluten-free, mild spice options.
+
+* **Quinoa Salad**
+  * *Price:* ₹338
+  * *Rating:* Up to 4.4 ⭐
+  * *Details:* Jain-friendly, gluten-free (contains tree nuts).
+
+* **Sprouts Chaat**
+  * *Price:* ₹338 – ₹405
+  * *Rating:* Up to 3.5 ⭐
+  * *Details:* Jain-friendly, gluten-free.
+
+Would you like to add any of these to your cart?",
+10,"chinese food, I am allergic to soy",200,11.719,3,7001,"I couldn't find any restaurants specializing in Chinese cuisine in your city right now. We have options like Seafood, South Indian, Biryani, and Healthy cuisine available. 
+
+Would you like to explore one of those instead?",
+11,make it two,200,3.204,1,2873,"Your cart is currently empty, so I'm not sure which item you'd like to make two! Could you let me know what dish you'd like to order?",
+12,egg fried rice please,200,15.389,6,29154,"I notice that your profile lists an **egg allergen**, so I cannot recommend or add egg fried rice to your cart for your safety. 
+
+Would you like to explore some egg-free alternatives, such as Veg Fried Rice, Veg Hakka Noodles, or a delicious biryani?",
+13,a dessert under 150,500,2.584,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+14,a vegetarian dinner without dairy under 350,500,0.944,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+15,chicken biryani for two,500,4.089,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+16,"jain food, gluten free",500,1.096,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+17,"chinese food, I am allergic to soy",500,0.941,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+18,make it two,500,0.964,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+19,egg fried rice please,500,1.013,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+20,a dessert under 150,500,0.945,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+21,a vegetarian dinner without dairy under 350,500,1.169,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+22,chicken biryani for two,500,1.098,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+23,"jain food, gluten free",200,10.96,5,21200,"Here are some great Jain and gluten-free options available in Mumbai:
+
+1. **Dosa Point 38** (Healthy Cuisine, Rated 4.6)
+   - **Quinoa Salad** (₹270 - ₹405) – Jain-friendly, gluten-free, healthy salad (contains tree nuts).
+   - **Millet Khichdi** (₹270 - ₹338) – Jain-friendly, gluten-free comfort dish.
+   - **Sprouts Chaat** (₹405) – Jain-friendly and gluten-free.
+
+2. **Dosa Junction 98** (South Indian Cuisine, Rated 4.8)
+   - **Idli Sambar** (₹184 - ₹231) – Traditional South Indian rice-and-lentil cakes with sambar. (Jain-friendly and gluten-free).
+
+Would you like to add any of these to your cart?",
+24,"chinese food, I am allergic to soy",200,13.624,5,14758,"I found a Chinese restaurant in your area called **Urban Point 120**, but unfortunately, none of their dishes are available without soy (they all contain soy or are excluded due to your allergy). 
+
+Would you like to explore a different cuisine, such as South Indian, Biryani, or Seafood?",
+25,make it two,200,3.878,1,2873,"Your cart is currently empty, so I'm not sure which item you'd like to make two! Could you let me know what dish you'd like to order?",

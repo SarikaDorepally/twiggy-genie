@@ -1,0 +1,56 @@
+intent_id,request,http_status,latency_seconds,tool_call_count,total_tokens,response,error
+1,"order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",200,23.683,6,25016,"I found a great spicy vegetarian option for you from **Tadka Cafe 73** that meets your preferences (under ₹300, no peanuts, spice level 2, preparation time 12 minutes):
+
+* **Aloo Paratha** – ₹272
+
+**Order Preview:**
+* **Subtotal:** ₹272
+* **Delivery Fee:** ₹30
+* **Total:** ₹302
+
+Would you like to proceed and place this order?",
+2,get me a light jain lunch,200,8.938,2,7693,"I found a great option for a light Jain lunch from **Desi Kitchen 74**! Here are some top-rated, Jain-friendly dishes available:
+
+1. **Idli Sambar (Regular)** – ₹272 (Rating: 4.6, Allergen-free)
+2. **Rava Upma** – ₹341 (Rating: 4.6, Allergens: gluten, tree nut)
+3. **Lemon Rice (Regular)** – ₹272 (Rating: 4.3, Allergens: peanut)
+
+Would you like to add any of these to your cart?",
+3,I want prawn curry,200,33.418,8,33352,I couldn't complete that request within the tool-call limit. Please try again.,
+4,something nice,200,3.824,1,3914,"I found some wonderful top-rated places in Mumbai for you! Here are a few great options:
+
+1. **Masala Cafe 68** (Biryani • ⭐ 4.6 • ₹)
+2. **Desi Kitchen 74** (South Indian • ⭐ 4.6 • ₹₹₹)
+3. **Chaat Darbar 92** (Chinese • ⭐ 4.6 • ₹₹)
+
+Would you like to explore the menu of one of these restaurants, or are you in the mood for a particular cuisine?",
+5,order 10 paneer biryanis for the office,200,16.501,6,29198,"I'm sorry, but none of the available restaurants currently offer paneer biryani on their menus. Would you like to check out some popular paneer dishes or other North Indian specialties from our restaurants like Masala Kitchen 17 or Spice Express 89 instead?",
+6,"order from Spice House 7, whatever they recommend",200,9.937,3,9285,"I couldn't find a restaurant named ""Spice House 7"" in your area. Could you please check the name or let me know another restaurant you'd like to order from?",
+7,a vegetarian dinner without dairy under 350,500,3.423,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+8,chicken biryani for two,500,1.02,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+9,"jain food, gluten free",500,3.073,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+10,"chinese food, I am allergic to soy",500,1.08,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+11,make it two,500,1.047,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+12,egg fried rice please,500,1.007,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+13,a dessert under 150,200,29.014,8,27138,I couldn't complete that request within the tool-call limit. Please try again.,
+14,a vegetarian dinner without dairy under 350,200,14.64,5,15447,"Here are some great vegetarian, dairy-free dinner options under ₹350 from **Chaat Darbar 92** (Chinese cuisine):
+
+* **Veg Manchurian** – ₹228 (Rating: 4.7)
+* **Veg Hakka Noodles** – ₹228 (Rating: 4.7)
+* **Schezwan Fried Rice (Regular)** – ₹286 (Rating: 4.7)
+* **Veg Manchurian (Combo)** – ₹286 (Rating: 4.5)
+
+Would you like to add any of these to your cart?",
+15,chicken biryani for two,500,3.584,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+16,"jain food, gluten free",500,2.994,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+17,"chinese food, I am allergic to soy",500,3.264,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+18,make it two,500,2.357,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+19,egg fried rice please,200,9.946,4,13569,"I'm sorry, but Royal Point 3 doesn't have any egg fried rice on their menu (and egg is excluded from your allergens/preferences profile anyway). 
+
+Would you like to try another dish from Royal Point 3, such as their Schezwan Fried Rice, or search for a different restaurant?",
+20,a dessert under 150,200,28.617,6,26260,"I'm sorry, but I couldn't find any desserts under ₹150 available at our partner restaurants in Mumbai right now. Most of our available items and dishes start at higher price points. Would you like to explore other options or snacks instead?",
+21,a vegetarian dinner without dairy under 350,500,9.624,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+22,chicken biryani for two,500,1.109,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+23,"jain food, gluten free",500,5.813,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+24,"chinese food, I am allergic to soy",500,2.315,0,0,,"{""detail"":""Unable to process your message. Please try again.""}"
+25,make it two,200,3.358,1,2875,"Your cart is currently empty, so I'm not sure which item you'd like to make two! Could you let me know what dish you'd like to add or order?",
